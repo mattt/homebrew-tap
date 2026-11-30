@@ -1,6 +1,6 @@
 cask "imcp" do
-  version "1.8.4"
-  sha256 "d4f976ff2faf115ba6927063bf7f2c4da760e1754e94961b792bda408911fcbc"
+  version "1.9.0"
+  sha256 "cbdd01ab99482d32b6ef148e93d2022a36810c981af7443eda709d4569183ed0"
 
   url "https://github.com/mattt/iMCP/releases/download/#{version}/iMCP.zip"
   name "iMCP"
