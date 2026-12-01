@@ -5,23 +5,23 @@ class Plonge < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mattt/plonge/releases/download/v0.5.2/plonge_0.5.2_darwin_arm64.tar.gz"
-      sha256 "4c58c35fb6d494207a3a325483467e3ba484214180db7b502a8e95997197d4a9"
+      url "https://github.com/mattt/plonge/releases/download/v0.6.0/plonge_0.6.0_darwin_arm64.tar.gz"
+      sha256 "39f867ff3851c61c7c033e43029966dc1f5e3b5fd1b6db1b105e7f4b572da2a4"
     end
     on_intel do
-      url "https://github.com/mattt/plonge/releases/download/v0.5.2/plonge_0.5.2_darwin_amd64.tar.gz"
-      sha256 "5da79b825ebc7fcb7b2e7e72a6f03e48983b93f1f9ad2d9f552b9c03c8eefaf5"
+      url "https://github.com/mattt/plonge/releases/download/v0.6.0/plonge_0.6.0_darwin_amd64.tar.gz"
+      sha256 "dcd6c6753e7258c4c0530533679776b38254756281d6aa80b19e00d421892e1b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mattt/plonge/releases/download/v0.5.2/plonge_0.5.2_linux_arm64.tar.gz"
-      sha256 "6552cd7f78a06358f549ad15903aee10fdbb3a367cb023f2db45ea698be4a518"
+      url "https://github.com/mattt/plonge/releases/download/v0.6.0/plonge_0.6.0_linux_arm64.tar.gz"
+      sha256 "a709e39a32777ad6d91a82c86baf6aab0e7a48a35230b03c858c726f5838774a"
     end
     on_intel do
-      url "https://github.com/mattt/plonge/releases/download/v0.5.2/plonge_0.5.2_linux_amd64.tar.gz"
-      sha256 "f2bf7e4977685a261afb7948278d4b05679f5cee4e2e1773246d0d6c3ce81e05"
+      url "https://github.com/mattt/plonge/releases/download/v0.6.0/plonge_0.6.0_linux_amd64.tar.gz"
+      sha256 "82937dc1c4b2214d6457e3b9a8d99ee39e92fcf75efec1c7f5f77dce33e7bde3"
     end
   end
 
