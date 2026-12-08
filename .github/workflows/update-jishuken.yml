@@ -35,7 +35,8 @@ jobs:
           brew install mattt/tap/jishuken
           brew test mattt/tap/jishuken
           brew audit --strict mattt/tap/jishuken
-          if brew deps --include-build mattt/tap/jishuken | grep -qx rust; then
+          deps="$(brew deps --include-build mattt/tap/jishuken)"
+          if grep -qx rust <<< "$deps"; then
             echo "The binary formula must not depend on Rust." >&2
             exit 1
           fi
